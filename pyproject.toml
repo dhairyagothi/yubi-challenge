@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketmind"
+version = "0.1.0"
+description = "Adaptive adversarial market-making agent and deterministic simulator"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = [
+  "adversaries", "agent", "analytics", "backtester", "benchmark",
+  "config", "exchange", "execution", "fair_value", "inventory",
+  "main", "models", "monitoring", "optimizer", "orderbook", "risk",
+  "simulator", "strategy", "tournament"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
