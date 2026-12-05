@@ -1,9 +1,9 @@
 # Problem 3 — Adversarial Market-Making Agent
 
-Candidate Name: Dhairya Gothi
-Institution & Roll Identifier: VIT Bhopal University | 23BCE10225
-GitHub Repository Link: https://github.com/dhairyagothi/yubi-challenge
-Target Commit Hash: [Frozen 7–40 character SHA]
+- Candidate Name: Dhairya Gothi
+- Institution & Roll Identifier: VIT Bhopal University | 23BCE10225
+- GitHub Repository Link: https://github.com/dhairyagothi/yubi-challenge
+- Target Commit Hash: fd2d768d10508dae71e592495d96af5f8f688116
 
 ## 1. Problem Definition
 
