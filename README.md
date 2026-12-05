@@ -1,9 +1,9 @@
 # MarketMind — Adaptive Adversarial Market-Making Agent
 
-Candidate Name: Dhairya Gothi
-Institution & Roll Identifier: VIT Bhopal University | 23BCE10225
-GitHub Repository Link: https://github.com/dhairyagothi/yubi-challenge
-Target Commit Hash: [Frozen 7–40 character SHA]
+- Candidate Name: Dhairya Gothi
+- Institution & Roll Identifier: VIT Bhopal University | 23BCE10225
+- GitHub Repository Link: https://github.com/dhairyagothi/yubi-challenge
+- Target Commit Hash: fd2d768d10508dae71e592495d96af5f8f688116
 
 MarketMind is a deterministic, exchange-neutral market-making system for Yubi Engineering Campus Challenge — Problem 3. It estimates fair value, quotes both sides of a market, manages inventory, detects adverse selection, enforces independent risk limits, and measures execution performance.
 
